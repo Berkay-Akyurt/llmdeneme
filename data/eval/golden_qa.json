@@ -1,0 +1,80 @@
+[
+  {
+    "id": "qa-01",
+    "question": "RAG mimarisi halusinasyonu nasil azaltir?",
+    "expected_source": "01_rag_temelleri.md",
+    "expected_keywords": ["halusinasyon", "belgelere dayandirir"]
+  },
+  {
+    "id": "qa-02",
+    "question": "Bir RAG hattinin uc ana asamasi nelerdir?",
+    "expected_source": "01_rag_temelleri.md",
+    "expected_keywords": ["ingestion", "retrieval", "generation"]
+  },
+  {
+    "id": "qa-03",
+    "question": "Chunk boyutu neden kritik bir tasarim kararidir?",
+    "expected_source": "01_rag_temelleri.md",
+    "expected_keywords": ["kritik", "tasarim karari"]
+  },
+  {
+    "id": "qa-04",
+    "question": "Hibrit aramada leksik ve semantik skorlar nasil birlestirilir?",
+    "expected_source": "05_embedding_ve_vektor.md",
+    "expected_keywords": ["Reciprocal Rank Fusion", "agirlikli"]
+  },
+  {
+    "id": "qa-05",
+    "question": "Sistem promptu modelin neyini belirler?",
+    "expected_source": "02_prompt_muhendisligi.md",
+    "expected_keywords": ["genel davranis", "kimlik", "uslup"]
+  },
+  {
+    "id": "qa-06",
+    "question": "Few-shot ornekleme nedir ve hangi gorevlerde dogrulugu artirir?",
+    "expected_source": "02_prompt_muhendisligi.md",
+    "expected_keywords": ["siniflandirma", "birkac ornek"]
+  },
+  {
+    "id": "qa-07",
+    "question": "Golden set nedir?",
+    "expected_source": "03_llm_degerlendirme.md",
+    "expected_keywords": ["soru-cevap", "referans"]
+  },
+  {
+    "id": "qa-08",
+    "question": "LLM-as-judge yaklasiminda degerlendirici modele ne verilmelidir?",
+    "expected_source": "03_llm_degerlendirme.md",
+    "expected_keywords": ["rubrik", "kriter"]
+  },
+  {
+    "id": "qa-09",
+    "question": "Agent ile workflow arasindaki fark nedir?",
+    "expected_source": "04_agentlar_ve_tool_use.md",
+    "expected_keywords": ["kontrol akisi", "kod belirler"]
+  },
+  {
+    "id": "qa-10",
+    "question": "Geri donusu zor araclar icin hangi guvenlik onlemi alinmalidir?",
+    "expected_source": "04_agentlar_ve_tool_use.md",
+    "expected_keywords": ["insan onayi", "guvenlik"]
+  },
+  {
+    "id": "qa-11",
+    "question": "Embedding modeli degistiginde neden tum korpus yeniden indekslenmelidir?",
+    "expected_source": "05_embedding_ve_vektor.md",
+    "expected_keywords": ["vektor uzaylari", "uyumsuz"]
+  },
+  {
+    "id": "qa-12",
+    "question": "Maliyet kontrolunun en etkili araci nedir?",
+    "expected_source": "06_production_llmops.md",
+    "expected_keywords": ["prompt caching", "girdi maliyeti"]
+  },
+  {
+    "id": "qa-13",
+    "question": "Hiz limiti ve sunucu hatalari nasil ele alinmalidir?",
+    "expected_source": "06_production_llmops.md",
+    "expected_keywords": ["ussel geri cekilme", "429"]
+  }
+]

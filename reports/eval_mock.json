@@ -1,0 +1,187 @@
+{
+  "timestamp": "2026-07-17T06:37:14.364824+00:00",
+  "model": "mock-extractive",
+  "tokens_estimated": true,
+  "num_items": 13,
+  "retrieval": {
+    "hit_rate": 1.0,
+    "mrr": 1.0
+  },
+  "accuracy": {
+    "accuracy": 1.0,
+    "mean_keyword_coverage": 1.0
+  },
+  "latency": {
+    "mean_seconds": 0.00016171084614423028,
+    "p95_seconds": 0.000205526999934591,
+    "mean_retrieval_ms": 0.04119792307532267
+  },
+  "tokens": {
+    "input": 4306,
+    "output": 1122
+  },
+  "cost_usd": 0.0,
+  "cost_projection": [
+    {
+      "model": "claude-fable-5",
+      "total_usd": 0.09916
+    },
+    {
+      "model": "claude-opus-4-8",
+      "total_usd": 0.04958
+    },
+    {
+      "model": "claude-sonnet-5",
+      "total_usd": 0.029748000000000004
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "total_usd": 0.009916000000000001
+    }
+  ],
+  "items": [
+    {
+      "id": "qa-01",
+      "correct": true,
+      "retrieval_hit": true,
+      "reciprocal_rank": 1.0,
+      "keyword_coverage": 1.0,
+      "latency_seconds": 0.00020001999985197472,
+      "input_tokens": 302,
+      "output_tokens": 30,
+      "answer": "RAG mimarisi halusinasyonu azaltir cunku model cevabini kendi parametrik hafizasi yerine getirilen belgelere dayandirir."
+    },
+    {
+      "id": "qa-02",
+      "correct": true,
+      "retrieval_hit": true,
+      "reciprocal_rank": 1.0,
+      "keyword_coverage": 1.0,
+      "latency_seconds": 0.00018921899993529223,
+      "input_tokens": 360,
+      "output_tokens": 79,
+      "answer": "Baglam parcalari: [01_rag_temelleri.md:1] Bir RAG hattinin uc ana asamasi vardir: ingestion, retrieval ve generation. [01_rag_temelleri.md:0] # RAG (Retrieval-Augmented Generation) Temelleri RAG, bir dil modelinin cevabini uretmeden once harici bir bilgi kaynagindan ilgili belgeleri getirip baglama ekleyen mimaridir."
+    },
+    {
+      "id": "qa-03",
+      "correct": true,
+      "retrieval_hit": true,
+      "reciprocal_rank": 1.0,
+      "keyword_coverage": 1.0,
+      "latency_seconds": 0.00015161200008151354,
+      "input_tokens": 343,
+      "output_tokens": 48,
+      "answer": "Baglam parcalari: [01_rag_temelleri.md:2] Chunk boyutu kritik bir tasarim kararidir. Pratikte 500 ile 1500 karakter arasi chunk boyutu ve paragraf sinirlarina saygili bolme iyi bir baslangictir."
+    },
+    {
+      "id": "qa-04",
+      "correct": true,
+      "retrieval_hit": true,
+      "reciprocal_rank": 1.0,
+      "keyword_coverage": 1.0,
+      "latency_seconds": 0.00014382499989551434,
+      "input_tokens": 337,
+      "output_tokens": 124,
+      "answer": "Baglam parcalari: [05_embedding_ve_vektor.md:2] Leksik arama ile semantik arama birbirini tamamlar. Hibrit aramada iki skorun agirlikli birlesimi ya da Reciprocal Rank Fusion kullanilir. [01_rag_temelleri.md:3] Retrieval icin iki ana yaklasim vardir: leksik arama ve semantik arama. BM25 gibi leksik yontemler kelime eslesmesine dayanir, hizli ve ucuzdur, harici servis gerektirmez. Semantik arama ise embedding vektorleri uzerinden kosinus benzerligi hesaplar ve es anlamli ifadeleri yakalayabilir."
+    },
+    {
+      "id": "qa-05",
+      "correct": true,
+      "retrieval_hit": true,
+      "reciprocal_rank": 1.0,
+      "keyword_coverage": 1.0,
+      "latency_seconds": 0.00015770599998177204,
+      "input_tokens": 367,
+      "output_tokens": 97,
+      "answer": "Baglam parcalari: [02_prompt_muhendisligi.md:1] Sistem promptu modelin genel davranisini belirler: kimlik, uslup, yasaklar ve cikti kurallari sistem promptunda yer alir. [06_production_llmops.md:2] Maliyet kontrolunun en etkili araci prompt caching'dir: sabit sistem promptu ve degismeyen baglam cache breakpoint ile isaretlenir, tekrarlanan isteklerde girdi maliyeti onemli olcude duser."
+    },
+    {
+      "id": "qa-06",
+      "correct": true,
+      "retrieval_hit": true,
+      "reciprocal_rank": 1.0,
+      "keyword_coverage": 1.0,
+      "latency_seconds": 0.00017416999992292403,
+      "input_tokens": 320,
+      "output_tokens": 96,
+      "answer": "Baglam parcalari: [02_prompt_muhendisligi.md:2] Few-shot ornekleme, modele istenen girdi-cikti bicimini gosteren birkac ornek vermektir ve ozellikle siniflandirma ile bicim donusumu gorevlerinde dogrulugu belirgin sekilde yukseltir. Retrieval icin hit rate ve MRR (Mean Reciprocal Rank) metrikleri kullanilir; generation icin cevabin baglama sadakati (faithfulness) ve dogrulugu olculur."
+    },
+    {
+      "id": "qa-07",
+      "correct": true,
+      "retrieval_hit": true,
+      "reciprocal_rank": 1.0,
+      "keyword_coverage": 1.0,
+      "latency_seconds": 0.00011192799991022184,
+      "input_tokens": 325,
+      "output_tokens": 108,
+      "answer": "Baglam parcalari: [03_llm_degerlendirme.md:4] Regresyon testleri her degisiklikten sonra ayni golden set uzerinde kosulur; boylece prompt veya model degisikliginin kaliteyi dusurup dusurmedigi somut olarak gorulur. Golden set, dogru cevaplari onceden bilinen soru-cevap ciftlerinden olusan referans veri setidir. [06_production_llmops.md:4] Dagitim oncesi her degisiklik golden set uzerinde regresyon degerlendirmesinden gecmelidir."
+    },
+    {
+      "id": "qa-08",
+      "correct": true,
+      "retrieval_hit": true,
+      "reciprocal_rank": 1.0,
+      "keyword_coverage": 1.0,
+      "latency_seconds": 0.0001727400000390844,
+      "input_tokens": 357,
+      "output_tokens": 143,
+      "answer": "Baglam parcalari: [03_llm_degerlendirme.md:3] LLM-as-judge yaklasiminda degerlendirici modele net bir rubrik verilmelidir: hangi kriterlere gore, hangi olcekle puanlayacagi acikca tanimlanir. Judge maliyeti dusurmek icin daha ucuz bir model degerlendirici olarak kullanilabilir ama executor'dan zayif bir judge guvenilir degildir. Hizli geri bildirim dongusu saglar ama es anlamli ifadeleri yakalayamaz; bu yuzden kritik sistemlerde LLM-as-judge ile birlikte kullanilir. Ucuncusu LLM-as-judge: guclu bir modelin, uretilen cevabi bir degerlendirme talimatiyla puanlamasidir."
+    },
+    {
+      "id": "qa-09",
+      "correct": true,
+      "retrieval_hit": true,
+      "reciprocal_rank": 1.0,
+      "keyword_coverage": 1.0,
+      "latency_seconds": 0.00011962000007770257,
+      "input_tokens": 324,
+      "output_tokens": 36,
+      "answer": "Workflow'dan farki kontrol akisidir: workflow'da adimlari kod belirler, agent'ta ise model hangi araci ne zaman cagiracagina kendisi karar verir."
+    },
+    {
+      "id": "qa-10",
+      "correct": true,
+      "retrieval_hit": true,
+      "reciprocal_rank": 1.0,
+      "keyword_coverage": 1.0,
+      "latency_seconds": 0.0001300060000630765,
+      "input_tokens": 333,
+      "output_tokens": 74,
+      "answer": "Baglam parcalari: [04_agentlar_ve_tool_use.md:4] Guvenlik acisindan geri donusu zor araclar (e-posta gonderme, veri silme, odeme) insan onayi arkasina alinmalidir. [06_production_llmops.md:3] Guvenilirlik icin hiz limiti (429) ve sunucu hatalari (5xx) ussel geri cekilme ile yeniden denenmelidir."
+    },
+    {
+      "id": "qa-11",
+      "correct": true,
+      "retrieval_hit": true,
+      "reciprocal_rank": 1.0,
+      "keyword_coverage": 1.0,
+      "latency_seconds": 0.00021717400011311838,
+      "input_tokens": 292,
+      "output_tokens": 78,
+      "answer": "Baglam parcalari: [05_embedding_ve_vektor.md:3] Embedding modeli degistiginde tum korpusun yeniden indekslenmesi gerekir cunku farkli modellerin vektor uzaylari uyumsuzdur. [05_embedding_ve_vektor.md:4] Reranking, ilk aramadan donen aday listesinin daha guclu (ama daha yavas) bir modelle yeniden siralanmasidir."
+    },
+    {
+      "id": "qa-12",
+      "correct": true,
+      "retrieval_hit": true,
+      "reciprocal_rank": 1.0,
+      "keyword_coverage": 1.0,
+      "latency_seconds": 0.00012869400006820797,
+      "input_tokens": 333,
+      "output_tokens": 94,
+      "answer": "Baglam parcalari: [06_production_llmops.md:2] Maliyet kontrolunun en etkili araci prompt caching'dir: sabit sistem promptu ve degismeyen baglam cache breakpoint ile isaretlenir, tekrarlanan isteklerde girdi maliyeti onemli olcude duser. [02_prompt_muhendisligi.md:3] Halusinasyonu azaltmanin en etkili prompt teknigi, modele \"bilmiyorsan bilmiyorum de\" iznini acikca vermektir."
+    },
+    {
+      "id": "qa-13",
+      "correct": true,
+      "retrieval_hit": true,
+      "reciprocal_rank": 1.0,
+      "keyword_coverage": 1.0,
+      "latency_seconds": 0.000205526999934591,
+      "input_tokens": 313,
+      "output_tokens": 115,
+      "answer": "Baglam parcalari: [06_production_llmops.md:3] Guvenilirlik icin hiz limiti (429) ve sunucu hatalari (5xx) ussel geri cekilme ile yeniden denenmelidir. Claude API tarafinda output_config.format parametresi ile sema zorunlu kilinabilir; boylece cikti her zaman gecerli JSON olur ve ayristirma hatalari ortadan kalkar. [04_agentlar_ve_tool_use.md:4] Guvenlik acisindan geri donusu zor araclar (e-posta gonderme, veri silme, odeme) insan onayi arkasina alinmalidir."
+    }
+  ]
+}
