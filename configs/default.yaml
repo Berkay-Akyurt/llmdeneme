@@ -1,0 +1,28 @@
+# RAG PoC varsayilan konfigurasyonu.
+# Her deger RAG_POC_<BOLUM>_<ALAN> ortam degiskeniyle ezilebilir,
+# ornegin RAG_POC_LLM_MODEL=claude-haiku-4-5
+
+corpus_dir: data/corpus
+eval_dataset: data/eval/golden_qa.json
+
+chunking:
+  max_chars: 1200        # bir chunk'in azami karakter sayisi
+  min_chars: 200         # bu esigin altindaki paragraflar komsusuyla birlestirilir
+
+retrieval:
+  top_k: 3               # LLM baglamina giren chunk sayisi
+  k1: 1.5                # BM25 terim frekansi doygunlugu
+  b: 0.75                # BM25 dokuman uzunlugu normalizasyonu
+
+llm:
+  provider: anthropic    # anthropic | mock
+  model: claude-opus-4-8
+  max_tokens: 1024
+  timeout_seconds: 120
+
+evaluation:
+  keyword_threshold: 0.5 # bir cevabin "dogru" sayilmasi icin beklenen anahtar
+                         # kelimelerin en az bu orani cevapta gecmeli
+
+logging:
+  level: INFO

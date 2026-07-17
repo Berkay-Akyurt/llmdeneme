@@ -1,0 +1,17 @@
+[project]
+name = "rag-poc"
+version = "0.1.0"
+description = "AI Engineering PoC: BM25 tabanli RAG soru-cevap sistemi ve degerlendirme harness'i"
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=0.100.0",
+    "PyYAML>=6.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"
